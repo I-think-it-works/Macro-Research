@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>中国宏观图表看板</title>
+<title>China Macro Dashboard 中国宏观看板</title>
 <style>
   :root {
     --bg: #f5f6f8;
@@ -33,6 +33,7 @@
     display: flex; gap: 18px; flex-wrap: wrap;
   }
   header .sub b { color: #cfe3bb; font-weight: 600; }
+  header .sub a { color: #cfe3bb; }
 
   /* ---------- 分组导航 ---------- */
   nav {
@@ -103,11 +104,10 @@
 
 <header>
   <div class="header-inner">
-    <h1>中国宏观图表看板</h1>
+    <h1>China Macro Dashboard 中国宏观看板</h1>
     <div class="sub">
-      <span>图表 <b id="chart-count">—</b> 张</span>
-      <span>最近更新 <b id="last-updated">—</b></span>
-      <span>由 Jupyter Notebook 自动更新</span>
+      <span>Latest Update 最近更新 <b id="last-updated">—</b></span>
+      <span>Author 作者: <a href="https://www.linkedin.com/in/haolong1/" target="_blank" rel="noopener">Hao Long 龙昊</a></span>
     </div>
     <nav id="nav"></nav>
   </div>
@@ -117,7 +117,7 @@
   <div id="status">正在加载图表清单…</div>
 </main>
 
-<footer>数据源：国家统计局 / 中国人民银行 / 市场交易数据 · 本站由 Notebook 定时执行自动生成</footer>
+<footer>数据源：见图表附注 · 本站由 Notebook 定时执行自动生成</footer>
 
 <div id="lightbox">
   <img id="lb-img" src="" alt="">
@@ -168,7 +168,7 @@ function render(manifest) {
     const sec = document.createElement("section");
     sec.className = "group";
     sec.id = anchor;
-    sec.innerHTML = `<h2>${esc(g)}<span class="cnt">${byGroup[g].length} 张</span></h2>`;
+    sec.innerHTML = `<h2>${esc(g)}</h2>`;
 
     const grid = document.createElement("div");
     grid.className = "grid";
@@ -186,7 +186,7 @@ function makeCard(m) {
     <div class="meta">
       <h3>${esc(m.title)}</h3>
       ${m.desc ? `<div class="desc">${esc(m.desc)}</div>` : ""}
-      <div class="time">更新于 ${esc(m.updated || "—")}</div>
+      <div class="time">更新于 ${esc(m.updated || "—").slice(0, 10))}</div>
     </div>`;
   card.onclick = () => openLightbox(m);
   return card;

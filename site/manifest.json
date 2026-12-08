@@ -1,226 +1,202 @@
 [
   {
     "id": "per_capita_income",
-    "group": "产出与收入",
-    "title": "全国居民人均可支配收入（同比对数增速）",
+    "group": "Output and Income 产出与收入",
+    "title": "Country-wide Resident Dispoable Income 全国居民可支配收入",
     "desc": "",
     "file": "charts/per_capita_income.png",
-    "updated": "2026-12-08 01:01"
+    "updated": "2026-12-08 15:29"
   },
   {
     "id": "capacity_utilization",
-    "group": "产出与收入",
-    "title": "工业产能利用率",
+    "group": "Output and Income 产出与收入",
+    "title": "Industrial Capacity Utilization 工业产能利用",
     "desc": "",
     "file": "charts/capacity_utilization.png",
-    "updated": "2026-12-08 01:01"
-  },
-  {
-    "id": "urban_unemployment",
-    "group": "劳动力市场",
-    "title": "城镇调查失业率",
-    "desc": "",
-    "file": "charts/urban_unemployment.png",
-    "updated": "2026-12-08 01:01"
+    "updated": "2026-12-08 15:29"
   },
   {
     "id": "housing_1",
-    "group": "房地产",
-    "title": "房地产指标（一）",
+    "group": "Real Estate 房地产",
+    "title": "Floor Area by Construction Stage 按建设阶段的房产面积",
     "desc": "",
     "file": "charts/housing_1.png",
-    "updated": "2026-12-08 01:01"
+    "updated": "2026-12-08 15:29"
   },
   {
     "id": "housing_2",
-    "group": "房地产",
-    "title": "房地产指标（二）",
+    "group": "Real Estate 房地产",
+    "title": "Cross-indicator Comparison 跨指标对比",
     "desc": "",
     "file": "charts/housing_2.png",
-    "updated": "2026-12-08 01:01"
+    "updated": "2026-12-08 15:29"
   },
   {
     "id": "pmi_manufacturing_1",
-    "group": "消费·订单·库存",
-    "title": "制造业 PMI（一）",
+    "group": "Consumption·Orders·Inventories 消费·订单·库存",
+    "title": "Manufacturing PMI 制造业 PMI",
     "desc": "",
     "file": "charts/pmi_manufacturing_1.png",
-    "updated": "2026-12-08 01:01"
+    "updated": "2026-12-08 15:29"
   },
   {
     "id": "pmi_manufacturing_2",
-    "group": "消费·订单·库存",
-    "title": "制造业 PMI（二）",
+    "group": "Consumption·Orders·Inventories 消费·订单·库存",
+    "title": "Manufacturing Sub PMI 制造业 PMI 分项）",
     "desc": "",
     "file": "charts/pmi_manufacturing_2.png",
-    "updated": "2026-12-08 01:01"
+    "updated": "2026-12-08 15:29"
   },
   {
     "id": "pmi_nonmanu_1",
-    "group": "消费·订单·库存",
-    "title": "非制造业 PMI（一）",
+    "group": "Consumption·Orders·Inventories 消费·订单·库存",
+    "title": "Non Manufacturing PMI 非制造业 PMI",
     "desc": "",
     "file": "charts/pmi_nonmanu_1.png",
-    "updated": "2026-12-08 01:01"
+    "updated": "2026-12-08 15:29"
   },
   {
     "id": "pmi_nonmanu_2",
-    "group": "消费·订单·库存",
-    "title": "非制造业 PMI（二）",
+    "group": "Consumption·Orders·Inventories 消费·订单·库存",
+    "title": "Non Manufacturing Sub PMI 非制造业 PMI 分项",
     "desc": "",
     "file": "charts/pmi_nonmanu_2.png",
-    "updated": "2026-12-08 01:01"
+    "updated": "2026-12-08 15:29"
   },
   {
     "id": "per_capita_exp",
-    "group": "消费·订单·库存",
-    "title": "全国居民人均支出",
+    "group": "Consumption·Orders·Inventories 消费·订单·库存",
+    "title": "Country-wide Resident Expenditure 全国居民支出",
     "desc": "",
     "file": "charts/per_capita_exp.png",
-    "updated": "2026-12-08 01:01"
+    "updated": "2026-12-08 15:29"
   },
   {
     "id": "industrial_ent",
-    "group": "消费·订单·库存",
-    "title": "工业企业主要经济指标",
+    "group": "Consumption·Orders·Inventories 消费·订单·库存",
+    "title": "Revenue of Industrial Companies 工业企业营业收入",
     "desc": "",
     "file": "charts/industrial_ent.png",
-    "updated": "2026-12-08 01:01"
+    "updated": "2026-12-08 15:29"
   },
   {
     "id": "retail_sales",
-    "group": "消费·订单·库存",
-    "title": "社会消费品零售总额",
+    "group": "Consumption·Orders·Inventories 消费·订单·库存",
+    "title": "Retail Sales of Consumer Goods 社会消费品零售总额",
     "desc": "",
     "file": "charts/retail_sales.png",
-    "updated": "2026-12-08 01:01"
+    "updated": "2026-12-08 15:29"
   },
   {
-    "id": "money_supply_1",
-    "group": "货币与信贷",
-    "title": "货币供应量（一）",
+    "id": "money_supply",
+    "group": "Money and Credit 货币与信贷",
+    "title": "Money Supply 货币供应量",
     "desc": "",
-    "file": "charts/money_supply_1.png",
-    "updated": "2026-12-08 01:01"
-  },
-  {
-    "id": "money_supply_2",
-    "group": "货币与信贷",
-    "title": "货币供应量（二）",
-    "desc": "",
-    "file": "charts/money_supply_2.png",
-    "updated": "2026-12-08 01:01"
+    "file": "charts/money_supply.png",
+    "updated": "2026-12-08 15:29"
   },
   {
     "id": "interbank_rate",
-    "group": "利率与汇率",
-    "title": "银行间市场利率",
+    "group": "Bond and Exchange Rates 利率与汇率",
+    "title": "Interbank Offered Rates 银行间市场利率",
     "desc": "",
     "file": "charts/interbank_rate.png",
-    "updated": "2026-12-08 01:01"
+    "updated": "2026-12-08 15:29"
   },
   {
     "id": "interbank_spread",
-    "group": "利率与汇率",
-    "title": "银行间利差（基点）",
+    "group": "Bond and Exchange Rates 利率与汇率",
+    "title": "Spread of Interbank Offered Rates 银行间市场利率的利差",
     "desc": "",
     "file": "charts/interbank_spread.png",
-    "updated": "2026-12-08 01:01"
+    "updated": "2026-12-08 15:29"
   },
   {
     "id": "bond_yield",
-    "group": "利率与汇率",
-    "title": "中美国债收益率",
+    "group": "Bond and Exchange Rates 利率与汇率",
+    "title": "Government Bond Yields 国债收益率",
     "desc": "",
     "file": "charts/bond_yield.png",
-    "updated": "2026-12-08 01:01"
+    "updated": "2026-12-08 15:29"
   },
   {
     "id": "bond_spread",
-    "group": "利率与汇率",
-    "title": "中美利差（基点）",
+    "group": "Bond and Exchange Rates 利率与汇率",
+    "title": "Spread of Government Bond Yields 国债收益率的利差",
     "desc": "",
     "file": "charts/bond_spread.png",
-    "updated": "2026-12-08 01:01"
+    "updated": "2026-12-08 15:29"
   },
   {
     "id": "rate_index",
-    "group": "利率与汇率",
-    "title": "利率与汇率指标（五）",
+    "group": "Bond and Exchange Rates 利率与汇率",
+    "title": "RMB Effective Exchange Rates 人民币有效汇率",
     "desc": "",
     "file": "charts/rate_index.png",
-    "updated": "2026-12-08 01:01"
+    "updated": "2026-12-08 15:29"
   },
   {
     "id": "fx_rate",
-    "group": "利率与汇率",
-    "title": "人民币汇率",
+    "group": "Bond and Exchange Rates 利率与汇率",
+    "title": "RMB Exchange Rates 人民币汇率",
     "desc": "",
     "file": "charts/fx_rate.png",
-    "updated": "2026-12-08 01:01"
+    "updated": "2026-12-08 15:29"
   },
   {
     "id": "ppi",
-    "group": "价格",
-    "title": "工业生产者出厂价格指数（PPI）",
+    "group": "Prices 价格",
+    "title": "Producer Price Indices 工业生产者出厂价格指数（PPI）",
     "desc": "",
     "file": "charts/ppi.png",
-    "updated": "2026-12-08 01:01"
+    "updated": "2026-12-08 15:29"
   },
   {
     "id": "cpi",
-    "group": "价格",
-    "title": "居民消费价格指数（CPI）",
+    "group": "Prices 价格",
+    "title": "Consumer Price Indices 居民消费价格指数（CPI）",
     "desc": "",
     "file": "charts/cpi.png",
-    "updated": "2026-12-08 01:01"
-  },
-  {
-    "id": "gdp_deflator",
-    "group": "价格",
-    "title": "GDP 平减指数",
-    "desc": "",
-    "file": "charts/gdp_deflator.png",
-    "updated": "2026-12-08 01:01"
+    "updated": "2026-12-08 15:29"
   },
   {
     "id": "csi_index",
-    "group": "股票市场",
-    "title": "中证指数走势",
+    "group": "Stock Market 股票市场",
+    "title": "Stock Index 股票指数",
     "desc": "",
     "file": "charts/csi_index.png",
-    "updated": "2026-12-08 01:01"
+    "updated": "2026-12-08 15:29"
   },
   {
     "id": "dividend_yield",
-    "group": "股票市场",
-    "title": "A 股股息率",
+    "group": "Stock Market 股票市场",
+    "title": "Dividend Yield 股息率",
     "desc": "",
     "file": "charts/dividend_yield.png",
-    "updated": "2026-12-08 01:01"
+    "updated": "2026-12-08 15:29"
   },
   {
     "id": "market_pe_1",
-    "group": "股票市场",
-    "title": "市场市盈率（一）",
+    "group": "Stock Market 股票市场",
+    "title": "P/E of Shanghai Stock Exchange 上证市盈率",
     "desc": "",
     "file": "charts/market_pe_1.png",
-    "updated": "2026-12-08 01:01"
+    "updated": "2026-12-08 15:29"
   },
   {
     "id": "market_pe_2",
-    "group": "股票市场",
-    "title": "市场市盈率（二）",
+    "group": "Stock Market 股票市场",
+    "title": "P/E of Shenzhen Stock Exchange 深证市盈率",
     "desc": "",
     "file": "charts/market_pe_2.png",
-    "updated": "2026-12-08 01:01"
+    "updated": "2026-12-08 15:29"
   },
   {
     "id": "index_pe",
-    "group": "股票市场",
-    "title": "指数市盈率",
+    "group": "Stock Market 股票市场",
+    "title": "Index of Stock Indices 指数市盈率",
     "desc": "",
     "file": "charts/index_pe.png",
-    "updated": "2026-12-08 01:01"
+    "updated": "2026-12-08 15:29"
   }
 ]
