@@ -139,7 +139,6 @@ function render(manifest) {
   const main = document.getElementById("main");
   const nav = document.getElementById("nav");
   document.getElementById("status")?.remove();
-  document.getElementById("chart-count").textContent = manifest.length;
 
   const times = manifest.map(m => m.updated).filter(Boolean).sort();
   document.getElementById("last-updated").textContent = times.length ? times[times.length - 1] : "—";
@@ -186,7 +185,7 @@ function makeCard(m) {
     <div class="meta">
       <h3>${esc(m.title)}</h3>
       ${m.desc ? `<div class="desc">${esc(m.desc)}</div>` : ""}
-      <div class="time">更新于 ${esc(m.updated || "—").slice(0, 10))}</div>
+      <div class="time">更新于 ${esc((m.updated || "—").slice(0, 10))}</div>
     </div>`;
   card.onclick = () => openLightbox(m);
   return card;
