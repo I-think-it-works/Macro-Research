@@ -5,7 +5,7 @@
     "title": "Country-wide Resident Dispoable Income 全国居民可支配收入",
     "desc": "",
     "file": "charts/per_capita_income.png",
-    "updated": "2026-12-10 09:29"
+    "updated": "2026-12-11 09:27"
   },
   {
     "id": "capacity_utilization",
@@ -13,7 +13,7 @@
     "title": "Industrial Capacity Utilization 工业产能利用",
     "desc": "",
     "file": "charts/capacity_utilization.png",
-    "updated": "2026-12-10 09:29"
+    "updated": "2026-12-11 09:27"
   },
   {
     "id": "housing_1",
@@ -21,7 +21,7 @@
     "title": "Floor Area by Construction Stage 按建设阶段的房产面积",
     "desc": "",
     "file": "charts/housing_1.png",
-    "updated": "2026-12-10 09:29"
+    "updated": "2026-12-11 09:27"
   },
   {
     "id": "housing_2",
@@ -29,7 +29,7 @@
     "title": "Cross-indicator Comparison 跨指标对比",
     "desc": "",
     "file": "charts/housing_2.png",
-    "updated": "2026-12-10 09:29"
+    "updated": "2026-12-11 09:27"
   },
   {
     "id": "pmi_manufacturing_1",
@@ -37,7 +37,7 @@
     "title": "Manufacturing PMI 制造业 PMI",
     "desc": "",
     "file": "charts/pmi_manufacturing_1.png",
-    "updated": "2026-12-10 09:29"
+    "updated": "2026-12-11 09:27"
   },
   {
     "id": "pmi_manufacturing_2",
@@ -45,7 +45,7 @@
     "title": "Manufacturing Sub PMI 制造业 PMI 分项）",
     "desc": "",
     "file": "charts/pmi_manufacturing_2.png",
-    "updated": "2026-12-10 09:29"
+    "updated": "2026-12-11 09:27"
   },
   {
     "id": "pmi_nonmanu_1",
@@ -53,7 +53,7 @@
     "title": "Non Manufacturing PMI 非制造业 PMI",
     "desc": "",
     "file": "charts/pmi_nonmanu_1.png",
-    "updated": "2026-12-10 09:29"
+    "updated": "2026-12-11 09:27"
   },
   {
     "id": "pmi_nonmanu_2",
@@ -61,7 +61,7 @@
     "title": "Non Manufacturing Sub PMI 非制造业 PMI 分项",
     "desc": "",
     "file": "charts/pmi_nonmanu_2.png",
-    "updated": "2026-12-10 09:29"
+    "updated": "2026-12-11 09:27"
   },
   {
     "id": "per_capita_exp",
@@ -69,7 +69,7 @@
     "title": "Country-wide Resident Expenditure 全国居民支出",
     "desc": "",
     "file": "charts/per_capita_exp.png",
-    "updated": "2026-12-10 09:29"
+    "updated": "2026-12-11 09:27"
   },
   {
     "id": "industrial_ent",
@@ -77,7 +77,7 @@
     "title": "Revenue of Industrial Companies 工业企业营业收入",
     "desc": "",
     "file": "charts/industrial_ent.png",
-    "updated": "2026-12-10 09:29"
+    "updated": "2026-12-11 09:27"
   },
   {
     "id": "retail_sales",
@@ -85,7 +85,7 @@
     "title": "Retail Sales of Consumer Goods 社会消费品零售总额",
     "desc": "",
     "file": "charts/retail_sales.png",
-    "updated": "2026-12-10 09:29"
+    "updated": "2026-12-11 09:27"
   },
   {
     "id": "money_supply",
@@ -93,7 +93,7 @@
     "title": "Money Supply 货币供应量",
     "desc": "",
     "file": "charts/money_supply.png",
-    "updated": "2026-12-10 09:29"
+    "updated": "2026-12-11 09:27"
   },
   {
     "id": "interbank_rate",
@@ -101,7 +101,7 @@
     "title": "Interbank Offered Rates 银行间市场利率",
     "desc": "",
     "file": "charts/interbank_rate.png",
-    "updated": "2026-12-10 09:29"
+    "updated": "2026-12-11 09:27"
   },
   {
     "id": "interbank_spread",
@@ -109,7 +109,7 @@
     "title": "Spread of Interbank Offered Rates 银行间市场利率的利差",
     "desc": "",
     "file": "charts/interbank_spread.png",
-    "updated": "2026-12-10 09:29"
+    "updated": "2026-12-11 09:27"
   },
   {
     "id": "bond_yield",
@@ -117,7 +117,7 @@
     "title": "Government Bond Yields 国债收益率",
     "desc": "",
     "file": "charts/bond_yield.png",
-    "updated": "2026-12-10 09:29"
+    "updated": "2026-12-11 09:27"
   },
   {
     "id": "bond_spread",
@@ -125,7 +125,7 @@
     "title": "Spread of Government Bond Yields 国债收益率的利差",
     "desc": "",
     "file": "charts/bond_spread.png",
-    "updated": "2026-12-10 09:29"
+    "updated": "2026-12-11 09:27"
   },
   {
     "id": "rate_index",
@@ -133,7 +133,7 @@
     "title": "RMB Effective Exchange Rates 人民币有效汇率",
     "desc": "",
     "file": "charts/rate_index.png",
-    "updated": "2026-12-10 09:29"
+    "updated": "2026-12-11 09:27"
   },
   {
     "id": "fx_rate",
@@ -141,7 +141,7 @@
     "title": "RMB Exchange Rates 人民币汇率",
     "desc": "",
     "file": "charts/fx_rate.png",
-    "updated": "2026-12-10 09:29"
+    "updated": "2026-12-11 09:27"
   },
   {
     "id": "ppi",
@@ -149,7 +149,7 @@
     "title": "Producer Price Indices 工业生产者出厂价格指数（PPI）",
     "desc": "",
     "file": "charts/ppi.png",
-    "updated": "2026-12-10 09:29"
+    "updated": "2026-12-11 09:27"
   },
   {
     "id": "cpi",
@@ -157,7 +157,7 @@
     "title": "Consumer Price Indices 居民消费价格指数（CPI）",
     "desc": "",
     "file": "charts/cpi.png",
-    "updated": "2026-12-10 09:29"
+    "updated": "2026-12-11 09:27"
   },
   {
     "id": "csi_index",
@@ -165,7 +165,7 @@
     "title": "Stock Index 股票指数",
     "desc": "",
     "file": "charts/csi_index.png",
-    "updated": "2026-12-10 09:29"
+    "updated": "2026-12-11 09:27"
   },
   {
     "id": "dividend_yield",
@@ -173,7 +173,7 @@
     "title": "Dividend Yield 股息率",
     "desc": "",
     "file": "charts/dividend_yield.png",
-    "updated": "2026-12-10 09:29"
+    "updated": "2026-12-11 09:27"
   },
   {
     "id": "market_pe_1",
@@ -181,7 +181,7 @@
     "title": "P/E of Shanghai Stock Exchange 上证市盈率",
     "desc": "",
     "file": "charts/market_pe_1.png",
-    "updated": "2026-12-10 09:29"
+    "updated": "2026-12-11 09:27"
   },
   {
     "id": "market_pe_2",
@@ -189,7 +189,7 @@
     "title": "P/E of Shenzhen Stock Exchange 深证市盈率",
     "desc": "",
     "file": "charts/market_pe_2.png",
-    "updated": "2026-12-10 09:29"
+    "updated": "2026-12-11 09:27"
   },
   {
     "id": "index_pe",
@@ -197,6 +197,6 @@
     "title": "Index of Stock Indices 指数市盈率",
     "desc": "",
     "file": "charts/index_pe.png",
-    "updated": "2026-12-10 09:29"
+    "updated": "2026-12-11 09:27"
   }
 ]
